@@ -208,17 +208,3 @@ Suggested article citation:
 License reference: <https://creativecommons.org/licenses/by/4.0/>.
 
 The dataset license applies to the source dataset. It does not automatically determine the license for original code, reports, or other materials created in this project; a separate project license should be chosen if those materials are to be redistributed.
-
-## 11. Current status and next steps
-
-- [ ] Download `weaving_dataset_full.csv` and `weaving_rejection_dataset.csv`.
-- [ ] Save the source files in `data/raw/` without modification.
-- [ ] Complete the schema and record-grain audit.
-- [ ] Document the meaning and unit of every selected field.
-- [ ] Validate missing values, duplicates, ranges, and key relationships.
-- [ ] Confirm which production and rejection KPIs can be calculated reliably.
-- [ ] Begin exploratory analysis only after the audit is complete.
-
----
-
-**Disclaimer:** This is an independent academic portfolio project. It is not affiliated with, endorsed by, or based on confidential data from IKEA or Evince Textiles Ltd.
